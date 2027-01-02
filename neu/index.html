@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Floss 7</title>
+<meta name="description" content="Kinetische Typografie: Schrift, Fluss, Form und Farbe, bildgenau exportiert.">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="floss-tor" content="c62bc52004377ca8b7df7a2dd4f7a471181557df5c4e0e5c45a00034c503ee42">
+<link rel="icon" href="app/icon.svg">
+<link rel="apple-touch-icon" href="app/icon.png">
+<link rel="preload" href="app/floss.js?v=93732329" as="script">
+<style>html{background:#0b0b0d;color-scheme:dark}</style>
+</head>
+<body>
+<!-- Zuerst das Logo, es lädt dann den Rest: siehe src/logo/start.ts -->
+<script src="app/start.js?v=93732329"></script>
+<link rel="stylesheet" href="app/floss.css?v=93732329">
+<div id="app"></div>
+<script>try { localStorage.getItem('x'); } catch { Object.defineProperty(window, 'localStorage', { value: { getItem: () => null, setItem() {}, removeItem() {} } }); } // Browserspeicher gesperrt: Es läuft trotzdem</script>
+</body>
+</html>
